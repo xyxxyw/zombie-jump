@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farcaster Zombie Jump</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ground"></div>
+        <img id="zombie" src="assets/zombie_walk1.png" alt="Zombie">
+        <div id="score">Skor: 0</div>
+        <div id="start-screen">
+            <h1>Farcaster Zombie Jump</h1>
+            <p>Tekan Spasi untuk Mulai & Melompat</p>
+        </div>
+        <div id="game-over-screen" class="hidden">
+            <h1>GAME OVER!</h1>
+            <p id="final-score"></p>
+            <button id="restart-button">Main Lagi</button>
+            <button id="share-button">Bagikan Skor ke Farcaster</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
